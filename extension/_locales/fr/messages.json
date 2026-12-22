@@ -1,0 +1,126 @@
+{
+  "language": {
+    "message": "fr",
+    "description": "Locale used for dates, prices and country names. Do not translate."
+  },
+  "extName": {
+    "message": "Prix transfrontaliers pour Lidl"
+  },
+  "extDescription": {
+    "message": "Compare les prix des boutiques en ligne Lidl entre pays et liste les offres Parkside en magasin. Non officiel, sans lien avec Lidl."
+  },
+  "toolbarTitle": {
+    "message": "Offres Parkside dans tous les pays Lidl"
+  },
+  "checking": {
+    "message": "Vérification des autres pays…"
+  },
+  "someShopsFailed": {
+    "message": "Certaines boutiques n’ont pas répondu"
+  },
+  "notElsewhere": {
+    "message": "Pas vendu dans les autres boutiques"
+  },
+  "pricesAbroad": {
+    "message": "Prix Lidl à l’étranger"
+  },
+  "lowest": {
+    "message": "Le moins cher : $1 $2"
+  },
+  "thisPage": {
+    "message": "Cette page"
+  },
+  "sameModel": {
+    "message": "Même code de modèle, vérifiez le contenu"
+  },
+  "notOnline": {
+    "message": "Non disponible en ligne"
+  },
+  "couldNotLoad": {
+    "message": "Échec du chargement"
+  },
+  "viewProduct": {
+    "message": "Voir le produit"
+  },
+  "fromPrice": {
+    "message": "à partir de $1"
+  },
+  "noRate": {
+    "message": "Pas de taux de change"
+  },
+  "withPlus": {
+    "message": "$1 avec Lidl Plus"
+  },
+  "opensTab": {
+    "message": "$1, $2, s’ouvre dans un nouvel onglet"
+  },
+  "notFoundIn": {
+    "message": "Introuvable dans : $1"
+  },
+  "sortNote": {
+    "message": "Trié par prix normal. Hors livraison ; vérifiez que la boutique livre chez vous."
+  },
+  "ecbNote": {
+    "message": "≈ converti au taux de la Banque centrale européenne."
+  },
+  "compareFailed": {
+    "message": "Impossible de comparer ce produit"
+  },
+  "reload": {
+    "message": "Rechargez la page pour réessayer."
+  },
+  "dealsLink": {
+    "message": "Offres Parkside de cette semaine et de la suivante"
+  },
+  "dealsTitle": {
+    "message": "Offres Parkside en magasin"
+  },
+  "closeDeals": {
+    "message": "Fermer les offres Parkside"
+  },
+  "loadingOffers": {
+    "message": "Chargement des offres de tous les pays…"
+  },
+  "offersFailed": {
+    "message": "Impossible de charger les offres. Fermez cette carte et réessayez."
+  },
+  "thisWeek": {
+    "message": "Cette semaine"
+  },
+  "nextWeek": {
+    "message": "Semaine prochaine"
+  },
+  "country": {
+    "message": "Pays"
+  },
+  "allCountries": {
+    "message": "Tous les pays"
+  },
+  "fromDate": {
+    "message": "dès le $1"
+  },
+  "was": {
+    "message": "avant $1"
+  },
+  "view": {
+    "message": "Voir"
+  },
+  "nothingThis": {
+    "message": "Aucune offre Parkside trouvée pour cette semaine."
+  },
+  "nothingNext": {
+    "message": "Aucune offre Parkside encore publiée pour la semaine prochaine."
+  },
+  "failedShops": {
+    "message": "Échec du chargement : $1"
+  },
+  "emptyThis": {
+    "message": "Rien d’indiqué pour cette semaine : $1. Le catalogue peut quand même en contenir."
+  },
+  "emptyNext": {
+    "message": "Rien d’indiqué pour la semaine prochaine : $1. Le catalogue peut quand même en contenir."
+  },
+  "openFolder": {
+    "message": "Ouvrir le catalogue :"
+  }
+}

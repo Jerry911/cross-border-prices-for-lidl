@@ -1,0 +1,126 @@
+{
+  "language": {
+    "message": "de",
+    "description": "Locale used for dates, prices and country names. Do not translate."
+  },
+  "extName": {
+    "message": "Ländervergleich für Lidl-Preise"
+  },
+  "extDescription": {
+    "message": "Vergleicht Preise der Lidl-Onlineshops zwischen Ländern und zeigt Parkside-Filialangebote. Inoffiziell, nicht mit Lidl verbunden."
+  },
+  "toolbarTitle": {
+    "message": "Parkside-Angebote in allen Lidl-Ländern"
+  },
+  "checking": {
+    "message": "Andere Länder werden geprüft…"
+  },
+  "someShopsFailed": {
+    "message": "Einige Shops wurden nicht geladen"
+  },
+  "notElsewhere": {
+    "message": "In den anderen Shops nicht erhältlich"
+  },
+  "pricesAbroad": {
+    "message": "Lidl-Preise im Ausland"
+  },
+  "lowest": {
+    "message": "Am günstigsten: $1 $2"
+  },
+  "thisPage": {
+    "message": "Diese Seite"
+  },
+  "sameModel": {
+    "message": "Gleicher Modellcode, Lieferumfang prüfen"
+  },
+  "notOnline": {
+    "message": "Nicht online erhältlich"
+  },
+  "couldNotLoad": {
+    "message": "Laden fehlgeschlagen"
+  },
+  "viewProduct": {
+    "message": "Produkt ansehen"
+  },
+  "fromPrice": {
+    "message": "ab $1"
+  },
+  "noRate": {
+    "message": "Kein Wechselkurs"
+  },
+  "withPlus": {
+    "message": "$1 mit Lidl Plus"
+  },
+  "opensTab": {
+    "message": "$1, $2, öffnet in neuem Tab"
+  },
+  "notFoundIn": {
+    "message": "Nicht gefunden in: $1"
+  },
+  "sortNote": {
+    "message": "Sortiert nach regulärem Preis. Ohne Versand; prüfe, ob der Shop zu dir liefert."
+  },
+  "ecbNote": {
+    "message": "≈ umgerechnet zum Kurs der Europäischen Zentralbank."
+  },
+  "compareFailed": {
+    "message": "Dieses Produkt konnte nicht verglichen werden"
+  },
+  "reload": {
+    "message": "Lade die Seite neu, um es erneut zu versuchen."
+  },
+  "dealsLink": {
+    "message": "Parkside-Angebote dieser und nächster Woche"
+  },
+  "dealsTitle": {
+    "message": "Parkside-Angebote in den Filialen"
+  },
+  "closeDeals": {
+    "message": "Parkside-Angebote schließen"
+  },
+  "loadingOffers": {
+    "message": "Angebote aller Länder werden geladen…"
+  },
+  "offersFailed": {
+    "message": "Die Angebote konnten nicht geladen werden. Schließe diese Karte und versuche es erneut."
+  },
+  "thisWeek": {
+    "message": "Diese Woche"
+  },
+  "nextWeek": {
+    "message": "Nächste Woche"
+  },
+  "country": {
+    "message": "Land"
+  },
+  "allCountries": {
+    "message": "Alle Länder"
+  },
+  "fromDate": {
+    "message": "ab $1"
+  },
+  "was": {
+    "message": "vorher $1"
+  },
+  "view": {
+    "message": "Ansehen"
+  },
+  "nothingThis": {
+    "message": "Keine Parkside-Angebote für diese Woche gefunden."
+  },
+  "nothingNext": {
+    "message": "Noch keine Parkside-Angebote für nächste Woche veröffentlicht."
+  },
+  "failedShops": {
+    "message": "Laden fehlgeschlagen: $1"
+  },
+  "emptyThis": {
+    "message": "Nichts gelistet für diese Woche: $1. Im Prospekt steht vielleicht trotzdem etwas."
+  },
+  "emptyNext": {
+    "message": "Nichts gelistet für nächste Woche: $1. Im Prospekt steht vielleicht trotzdem etwas."
+  },
+  "openFolder": {
+    "message": "Prospekt öffnen:"
+  }
+}

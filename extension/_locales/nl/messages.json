@@ -1,0 +1,126 @@
+{
+  "language": {
+    "message": "nl",
+    "description": "Locale used for dates, prices and country names. Do not translate."
+  },
+  "extName": {
+    "message": "Prijzen over de grens voor Lidl"
+  },
+  "extDescription": {
+    "message": "Vergelijkt prijzen van Lidl-webshops tussen landen en toont Parkside-winkelaanbiedingen. Niet officieel, niet verbonden aan Lidl."
+  },
+  "toolbarTitle": {
+    "message": "Parkside-aanbiedingen in alle Lidl-landen"
+  },
+  "checking": {
+    "message": "Andere landen controleren…"
+  },
+  "someShopsFailed": {
+    "message": "Sommige shops zijn niet geladen"
+  },
+  "notElsewhere": {
+    "message": "Niet te koop in de andere shops"
+  },
+  "pricesAbroad": {
+    "message": "Lidl-prijzen in het buitenland"
+  },
+  "lowest": {
+    "message": "Laagste: $1 $2"
+  },
+  "thisPage": {
+    "message": "Deze pagina"
+  },
+  "sameModel": {
+    "message": "Zelfde modelcode, controleer de inhoud"
+  },
+  "notOnline": {
+    "message": "Niet online verkrijgbaar"
+  },
+  "couldNotLoad": {
+    "message": "Laden mislukt"
+  },
+  "viewProduct": {
+    "message": "Bekijk product"
+  },
+  "fromPrice": {
+    "message": "vanaf $1"
+  },
+  "noRate": {
+    "message": "Geen wisselkoers"
+  },
+  "withPlus": {
+    "message": "$1 met Lidl Plus"
+  },
+  "opensTab": {
+    "message": "$1, $2, opent in een nieuw tabblad"
+  },
+  "notFoundIn": {
+    "message": "Niet gevonden in: $1"
+  },
+  "sortNote": {
+    "message": "Gesorteerd op normale prijs. Exclusief levering; controleer of de shop bij jou levert."
+  },
+  "ecbNote": {
+    "message": "≈ omgerekend tegen de koers van de Europese Centrale Bank."
+  },
+  "compareFailed": {
+    "message": "Dit product kon niet worden vergeleken"
+  },
+  "reload": {
+    "message": "Herlaad de pagina om het opnieuw te proberen."
+  },
+  "dealsLink": {
+    "message": "Parkside-deals van deze en volgende week"
+  },
+  "dealsTitle": {
+    "message": "Parkside-deals in de winkels"
+  },
+  "closeDeals": {
+    "message": "Parkside-deals sluiten"
+  },
+  "loadingOffers": {
+    "message": "Aanbiedingen van alle landen laden…"
+  },
+  "offersFailed": {
+    "message": "De aanbiedingen konden niet worden geladen. Sluit deze kaart en probeer het opnieuw."
+  },
+  "thisWeek": {
+    "message": "Deze week"
+  },
+  "nextWeek": {
+    "message": "Volgende week"
+  },
+  "country": {
+    "message": "Land"
+  },
+  "allCountries": {
+    "message": "Alle landen"
+  },
+  "fromDate": {
+    "message": "vanaf $1"
+  },
+  "was": {
+    "message": "was $1"
+  },
+  "view": {
+    "message": "Bekijk"
+  },
+  "nothingThis": {
+    "message": "Geen Parkside-aanbiedingen gevonden voor deze week."
+  },
+  "nothingNext": {
+    "message": "Nog geen Parkside-aanbiedingen gepubliceerd voor volgende week."
+  },
+  "failedShops": {
+    "message": "Laden mislukt: $1"
+  },
+  "emptyThis": {
+    "message": "Niets vermeld voor deze week: $1. In de folder staat misschien toch iets."
+  },
+  "emptyNext": {
+    "message": "Niets vermeld voor volgende week: $1. In de folder staat misschien toch iets."
+  },
+  "openFolder": {
+    "message": "Open de folder:"
+  }
+}

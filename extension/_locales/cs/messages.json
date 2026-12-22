@@ -1,0 +1,126 @@
+{
+  "language": {
+    "message": "cs",
+    "description": "Locale used for dates, prices and country names. Do not translate."
+  },
+  "extName": {
+    "message": "Přeshraniční ceny pro Lidl"
+  },
+  "extDescription": {
+    "message": "Porovnává ceny v e-shopech Lidl mezi zeměmi a zobrazuje nabídky Parkside v prodejnách. Neoficiální, bez vazby na Lidl."
+  },
+  "toolbarTitle": {
+    "message": "Nabídky Parkside ve všech zemích Lidlu"
+  },
+  "checking": {
+    "message": "Kontroluji ostatní země…"
+  },
+  "someShopsFailed": {
+    "message": "Některé obchody se nenačetly"
+  },
+  "notElsewhere": {
+    "message": "V ostatních obchodech se neprodává"
+  },
+  "pricesAbroad": {
+    "message": "Ceny Lidlu v zahraničí"
+  },
+  "lowest": {
+    "message": "Nejlevnější: $1 $2"
+  },
+  "thisPage": {
+    "message": "Tato stránka"
+  },
+  "sameModel": {
+    "message": "Stejný kód modelu, zkontrolujte obsah balení"
+  },
+  "notOnline": {
+    "message": "Není dostupné online"
+  },
+  "couldNotLoad": {
+    "message": "Nepodařilo se načíst"
+  },
+  "viewProduct": {
+    "message": "Zobrazit produkt"
+  },
+  "fromPrice": {
+    "message": "od $1"
+  },
+  "noRate": {
+    "message": "Chybí směnný kurz"
+  },
+  "withPlus": {
+    "message": "$1 s Lidl Plus"
+  },
+  "opensTab": {
+    "message": "$1, $2, otevře se na nové kartě"
+  },
+  "notFoundIn": {
+    "message": "Nenalezeno: $1"
+  },
+  "sortNote": {
+    "message": "Seřazeno podle běžné ceny. Bez dopravy; ověřte, zda k vám obchod doručuje."
+  },
+  "ecbNote": {
+    "message": "≈ přepočteno kurzem Evropské centrální banky."
+  },
+  "compareFailed": {
+    "message": "Tento produkt se nepodařilo porovnat"
+  },
+  "reload": {
+    "message": "Načtěte stránku znovu a zkuste to ještě jednou."
+  },
+  "dealsLink": {
+    "message": "Nabídky Parkside tento a příští týden"
+  },
+  "dealsTitle": {
+    "message": "Nabídky Parkside v prodejnách"
+  },
+  "closeDeals": {
+    "message": "Zavřít nabídky Parkside"
+  },
+  "loadingOffers": {
+    "message": "Načítám nabídky ze všech zemí…"
+  },
+  "offersFailed": {
+    "message": "Nabídky se nepodařilo načíst. Zavřete tuto kartu a zkuste to znovu."
+  },
+  "thisWeek": {
+    "message": "Tento týden"
+  },
+  "nextWeek": {
+    "message": "Příští týden"
+  },
+  "country": {
+    "message": "Země"
+  },
+  "allCountries": {
+    "message": "Všechny země"
+  },
+  "fromDate": {
+    "message": "od $1"
+  },
+  "was": {
+    "message": "dříve $1"
+  },
+  "view": {
+    "message": "Zobrazit"
+  },
+  "nothingThis": {
+    "message": "Pro tento týden nebyly nalezeny žádné nabídky Parkside."
+  },
+  "nothingNext": {
+    "message": "Pro příští týden zatím nejsou zveřejněny žádné nabídky Parkside."
+  },
+  "failedShops": {
+    "message": "Nepodařilo se načíst: $1"
+  },
+  "emptyThis": {
+    "message": "Pro tento týden nic uvedeno: $1. V letáku přesto něco být může."
+  },
+  "emptyNext": {
+    "message": "Pro příští týden nic uvedeno: $1. V letáku přesto něco být může."
+  },
+  "openFolder": {
+    "message": "Otevřít leták:"
+  }
+}

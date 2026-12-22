@@ -1,0 +1,71 @@
+{
+  "manifest_version": 2,
+  "name": "__MSG_extName__",
+  "version": "1.5.0",
+  "description": "__MSG_extDescription__",
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  },
+  "permissions": [
+    "storage",
+    "https://www.lidl.be/*",
+    "https://www.lidl.fr/*",
+    "https://www.lidl.es/*",
+    "https://www.lidl.de/*",
+    "https://www.lidl.nl/*",
+    "https://www.lidl.cz/*",
+    "https://www.lidl.sk/*",
+    "https://www.lidl.pl/*",
+    "https://www.ecb.europa.eu/stats/eurofxref/*"
+  ],
+  "background": {
+    "scripts": [
+      "core.js",
+      "background.js"
+    ],
+    "persistent": false
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.lidl.be/*",
+        "https://www.lidl.fr/*",
+        "https://www.lidl.es/*",
+        "https://www.lidl.de/*",
+        "https://www.lidl.nl/*",
+        "https://www.lidl.cz/*",
+        "https://www.lidl.sk/*",
+        "https://www.lidl.pl/*"
+      ],
+      "js": [
+        "core.js",
+        "ui.js",
+        "deals.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{075bf99e-1d2c-42a6-9718-5abbf13a6c26}",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
+    }
+  },
+  "browser_action": {
+    "default_title": "__MSG_toolbarTitle__",
+    "default_icon": "icons/icon.svg",
+    "default_popup": "popup.html",
+    "default_area": "navbar"
+  },
+  "default_locale": "en"
+}
