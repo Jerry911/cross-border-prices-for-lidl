@@ -4,6 +4,22 @@ Open a product on lidl.be, .fr, .es, .de, .nl, .cz, .sk or .pl and a small card 
 Click a price to open that product in the other shop, in a new tab.
 Unofficial; not affiliated with Lidl.
 
+## Screenshots
+| Price card | Parkside deals |
+|---|---|
+| <img src="docs/price-card-en.png" width="334" alt="Card listing the price of one vacuum in six countries, Czechia lowest at about 69 euros"> | <img src="docs/parkside-deals-en.png" width="424" alt="Card listing Parkside store offers of this week, grouped by product, with a price per country"> |
+
+<details>
+<summary>In Dutch</summary>
+
+| Prijskaart | Parkside-deals |
+|---|---|
+| <img src="docs/price-card-nl.png" width="334" alt="The price card in Dutch"> | <img src="docs/parkside-deals-nl.png" width="424" alt="The Parkside deals card in Dutch"> |
+
+</details>
+
+Sample of prices and offers from 21 December 2026. Product photos are left out here.
+
 ## Parkside deals
 The link at the bottom of the card opens a second card with Parkside store offers of this week and next week
 in all eight countries, grouped by product. The toolbar button opens the same list from any page.
