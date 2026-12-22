@@ -25,5 +25,11 @@ var LidlUi = (() => {
     nl: ["BE", "NL"], fr: ["BE", "FR"], de: ["DE"], es: ["ES"], cs: ["CZ", "SK"], sk: ["SK", "CZ"], pl: ["PL"],
   }[t("language")] || [];
 
-  return { el, t, nameShops, locale, countryName, money, inEuros };
+  // Difference with the price of the shop being visited, e.g. "-€8.64" or "+€12.00"
+  const diff = (r, home) =>
+    r.match === "current" || !home || typeof home.eur !== "number" || typeof r.eur !== "number" || Math.abs(r.eur - home.eur) < 0.005
+      ? ""
+      : new Intl.NumberFormat(locale, { style: "currency", currency: "EUR", signDisplay: "exceptZero" }).format(r.eur - home.eur);
+
+  return { diff, el, t, nameShops, locale, countryName, money, inEuros };
 })();

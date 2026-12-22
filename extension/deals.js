@@ -73,9 +73,10 @@ var LidlDeals = (() => {
     return item;
   }
 
-  function folderLinks() {
+  function folderLinks(countries) {
     const box = el("div", "note", t("openFolder") + " ");
-    Object.entries(C.SHOPS).forEach(([code, s], i) => {
+    countries.forEach((code, i) => {
+      const s = C.SHOPS[code];
       const a = el("a", "", countryName(code));
       Object.assign(a, { href: `https://${s.host}${s.folder}`, target: "_blank", rel: "noopener noreferrer" });
       if (i) box.append(" · ");
@@ -85,16 +86,25 @@ var LidlDeals = (() => {
   }
 
   // Draws the card into `root`. Product names come from a shop in the reader's language, else from `home`.
-  async function open(root, { home, onClose }) {
+  async function open(root, { home, onClose, onSettings }) {
     const card = el("section", "deals");
     card.setAttribute("aria-label", t("dealsTitle"));
     const top = el("div", "top");
     top.append(el("h2", "", t("dealsTitle")));
+    const tools = el("span");
+    top.append(tools);
+    if (onSettings) {
+      const gear = el("button", "", "⚙");
+      gear.setAttribute("aria-label", t("settings"));
+      gear.title = t("settings");
+      gear.addEventListener("click", onSettings);
+      tools.append(gear);
+    }
     if (onClose) {
       const close = el("button", "", "✕");
       close.setAttribute("aria-label", t("closeDeals"));
       close.addEventListener("click", onClose);
-      top.append(close);
+      tools.append(close);
     }
     const content = el("div", "list");
     content.append(el("div", "note", t("loadingOffers")));
@@ -123,7 +133,7 @@ var LidlDeals = (() => {
 
     const label = el("label", "", t("country"));
     const select = el("select");
-    select.append(new Option(t("allCountries"), ""), ...Object.keys(C.SHOPS).map((c) => new Option(countryName(c), c)));
+    select.append(new Option(t("allCountries"), ""), ...shops.map((s) => s.country).map((c) => new Option(countryName(c), c)));
     select.addEventListener("change", () => { country = select.value; draw(); });
     label.append(select);
     content.before(tabs, label);
@@ -138,7 +148,7 @@ var LidlDeals = (() => {
       if (!rows.length) rows.push(el("div", "note", week === "next" ? t("nothingNext") : t("nothingThis")));
       if (failed.length) rows.push(el("div", "note", t("failedShops", names(failed))));
       if (empty.length && !country) rows.push(el("div", "note", t(week === "this" ? "emptyThis" : "emptyNext", names(empty))));
-      rows.push(folderLinks());
+      rows.push(folderLinks(shops.map((s) => s.country)));
       content.replaceChildren(...rows);
       content.scrollTop = 0;
     }

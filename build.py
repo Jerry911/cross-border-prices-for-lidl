@@ -12,7 +12,7 @@ c = {
     "manifest_version": 3, "name": m["name"], "version": v, "description": "__MSG_storeDescription__",
     "default_locale": "en", "minimum_chrome_version": "116", "icons": icons,
     "permissions": ["storage"], "host_permissions": [p for p in m["permissions"] if p.startswith("https")],
-    "background": {"service_worker": "worker.js"}, "content_scripts": m["content_scripts"],
+    "background": {"service_worker": "worker.js"}, "content_scripts": m["content_scripts"], "options_ui": m["options_ui"],
     "action": {"default_title": m["browser_action"]["default_title"], "default_icon": icons, "default_popup": "popup.html"},
 }
 json.dump(c, open(f"{out}/manifest.json", "w"), indent=2)

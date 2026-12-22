@@ -122,5 +122,59 @@
   },
   "openFolder": {
     "message": "Otvoriť leták:"
+  },
+  "paused": {
+    "message": "Obchod odmietol dopyt, hodinová prestávka"
+  },
+  "settings": {
+    "message": "Nastavenia"
+  },
+  "settingsWhere": {
+    "message": "Zobrazovať ceny"
+  },
+  "onProduct": {
+    "message": "Na stránkach produktov"
+  },
+  "onTiles": {
+    "message": "Na dlaždiciach produktov pri prezeraní"
+  },
+  "inCart": {
+    "message": "V košíku"
+  },
+  "settingsCountries": {
+    "message": "Krajiny"
+  },
+  "settingsCountriesNote": {
+    "message": "Obchod, ktorý navštevujete, sa počíta vždy, aj keď je tu vypnutý."
+  },
+  "cartTitle": {
+    "message": "Váš košík v iných krajinách"
+  },
+  "thisCart": {
+    "message": "Tento košík"
+  },
+  "itemsOf": {
+    "message": "$1 z $2 položiek"
+  },
+  "cartMix": {
+    "message": "Každá položka v najlacnejšom obchode: $1"
+  },
+  "cartPerItem": {
+    "message": "Najlacnejší obchod pre každú položku"
+  },
+  "cartNote": {
+    "message": "Bežné ceny bez dopravy. Do súčtov sa počítajú len položky, ktoré sa dajú objednať online."
+  },
+  "cartCheapestHere": {
+    "message": "Váš košík je najlacnejší tu"
+  },
+  "cartLowest": {
+    "message": "Košík najlacnejšie: $1 $2"
+  },
+  "cheapestHere": {
+    "message": "Najlacnejšie tu"
+  },
+  "compareAbroad": {
+    "message": "Porovnať krajiny"
   }
 }

@@ -122,5 +122,59 @@
   },
   "openFolder": {
     "message": "Open the folder:"
+  },
+  "paused": {
+    "message": "Shop refused, paused for an hour"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "settingsWhere": {
+    "message": "Show prices"
+  },
+  "onProduct": {
+    "message": "On product pages"
+  },
+  "onTiles": {
+    "message": "On product tiles while browsing"
+  },
+  "inCart": {
+    "message": "In the shopping cart"
+  },
+  "settingsCountries": {
+    "message": "Countries"
+  },
+  "settingsCountriesNote": {
+    "message": "The shop you are visiting always counts, even when it is off here."
+  },
+  "cartTitle": {
+    "message": "Your cart in other countries"
+  },
+  "thisCart": {
+    "message": "This cart"
+  },
+  "itemsOf": {
+    "message": "$1 of $2 items"
+  },
+  "cartMix": {
+    "message": "Each item from its cheapest shop: $1"
+  },
+  "cartPerItem": {
+    "message": "Cheapest shop per item"
+  },
+  "cartNote": {
+    "message": "Regular prices, delivery not included. Only items that can be ordered online count in the totals."
+  },
+  "cartCheapestHere": {
+    "message": "Your cart is cheapest here"
+  },
+  "cartLowest": {
+    "message": "Cart lowest: $1 $2"
+  },
+  "cheapestHere": {
+    "message": "Cheapest here"
+  },
+  "compareAbroad": {
+    "message": "Compare countries"
   }
 }

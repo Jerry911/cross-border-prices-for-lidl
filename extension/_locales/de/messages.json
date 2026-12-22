@@ -122,5 +122,59 @@
   },
   "openFolder": {
     "message": "Prospekt öffnen:"
+  },
+  "paused": {
+    "message": "Shop hat abgelehnt, eine Stunde Pause"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "settingsWhere": {
+    "message": "Preise anzeigen"
+  },
+  "onProduct": {
+    "message": "Auf Produktseiten"
+  },
+  "onTiles": {
+    "message": "Auf Produktkacheln beim Stöbern"
+  },
+  "inCart": {
+    "message": "Im Warenkorb"
+  },
+  "settingsCountries": {
+    "message": "Länder"
+  },
+  "settingsCountriesNote": {
+    "message": "Der Shop, den du besuchst, zählt immer, auch wenn er hier aus ist."
+  },
+  "cartTitle": {
+    "message": "Dein Warenkorb in anderen Ländern"
+  },
+  "thisCart": {
+    "message": "Dieser Warenkorb"
+  },
+  "itemsOf": {
+    "message": "$1 von $2 Artikeln"
+  },
+  "cartMix": {
+    "message": "Jeder Artikel im günstigsten Shop: $1"
+  },
+  "cartPerItem": {
+    "message": "Günstigster Shop pro Artikel"
+  },
+  "cartNote": {
+    "message": "Reguläre Preise, ohne Versand. Nur online bestellbare Artikel zählen in den Summen."
+  },
+  "cartCheapestHere": {
+    "message": "Dein Warenkorb ist hier am günstigsten"
+  },
+  "cartLowest": {
+    "message": "Warenkorb am günstigsten: $1 $2"
+  },
+  "cheapestHere": {
+    "message": "Hier am günstigsten"
+  },
+  "compareAbroad": {
+    "message": "Länder vergleichen"
   }
 }

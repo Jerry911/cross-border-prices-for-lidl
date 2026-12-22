@@ -122,5 +122,59 @@
   },
   "openFolder": {
     "message": "Open de folder:"
+  },
+  "paused": {
+    "message": "Shop weigerde, een uur gepauzeerd"
+  },
+  "settings": {
+    "message": "Instellingen"
+  },
+  "settingsWhere": {
+    "message": "Prijzen tonen"
+  },
+  "onProduct": {
+    "message": "Op productpagina’s"
+  },
+  "onTiles": {
+    "message": "Op producttegels tijdens het browsen"
+  },
+  "inCart": {
+    "message": "In de winkelwagen"
+  },
+  "settingsCountries": {
+    "message": "Landen"
+  },
+  "settingsCountriesNote": {
+    "message": "De shop die je bezoekt telt altijd mee, ook als die hier uit staat."
+  },
+  "cartTitle": {
+    "message": "Je winkelwagen in andere landen"
+  },
+  "thisCart": {
+    "message": "Deze winkelwagen"
+  },
+  "itemsOf": {
+    "message": "$1 van $2 artikelen"
+  },
+  "cartMix": {
+    "message": "Elk artikel bij de goedkoopste shop: $1"
+  },
+  "cartPerItem": {
+    "message": "Goedkoopste shop per artikel"
+  },
+  "cartNote": {
+    "message": "Normale prijzen, exclusief levering. Alleen artikelen die online te bestellen zijn, tellen mee in de totalen."
+  },
+  "cartCheapestHere": {
+    "message": "Je winkelwagen is hier het goedkoopst"
+  },
+  "cartLowest": {
+    "message": "Winkelwagen laagst: $1 $2"
+  },
+  "cheapestHere": {
+    "message": "Hier het goedkoopst"
+  },
+  "compareAbroad": {
+    "message": "Vergelijk landen"
   }
 }

@@ -122,5 +122,59 @@
   },
   "openFolder": {
     "message": "Ouvrir le catalogue :"
+  },
+  "paused": {
+    "message": "Boutique bloquée, pause d’une heure"
+  },
+  "settings": {
+    "message": "Paramètres"
+  },
+  "settingsWhere": {
+    "message": "Afficher les prix"
+  },
+  "onProduct": {
+    "message": "Sur les pages produit"
+  },
+  "onTiles": {
+    "message": "Sur les vignettes pendant la navigation"
+  },
+  "inCart": {
+    "message": "Dans le panier"
+  },
+  "settingsCountries": {
+    "message": "Pays"
+  },
+  "settingsCountriesNote": {
+    "message": "La boutique que vous visitez compte toujours, même si elle est désactivée ici."
+  },
+  "cartTitle": {
+    "message": "Votre panier dans d’autres pays"
+  },
+  "thisCart": {
+    "message": "Ce panier"
+  },
+  "itemsOf": {
+    "message": "$1 articles sur $2"
+  },
+  "cartMix": {
+    "message": "Chaque article dans la boutique la moins chère : $1"
+  },
+  "cartPerItem": {
+    "message": "Boutique la moins chère par article"
+  },
+  "cartNote": {
+    "message": "Prix normaux, hors livraison. Seuls les articles disponibles en ligne comptent dans les totaux."
+  },
+  "cartCheapestHere": {
+    "message": "Votre panier est le moins cher ici"
+  },
+  "cartLowest": {
+    "message": "Panier le moins cher : $1 $2"
+  },
+  "cheapestHere": {
+    "message": "Le moins cher ici"
+  },
+  "compareAbroad": {
+    "message": "Comparer les pays"
   }
 }

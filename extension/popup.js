@@ -4,4 +4,4 @@ browser.runtime.getPlatformInfo().then(({ os }) => {
 });
 document.documentElement.lang = LidlUi.locale;
 document.title = LidlUi.t("dealsTitle");
-LidlDeals.open(document.getElementById("root"), { home: "BE" });
+LidlDeals.open(document.getElementById("root"), { home: "BE", onSettings: () => browser.runtime.openOptionsPage() });

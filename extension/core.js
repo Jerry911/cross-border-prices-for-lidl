@@ -25,7 +25,7 @@ var LidlCore = (() => {
   }
 
   const gridboxUrl = (country, lang, erp) =>
-    `https://${SHOPS[country].host}/p/api/gridboxes/${country}/${lang}?erpNumbers=${encodeURIComponent(erp)}`;
+    `https://${SHOPS[country].host}/p/api/gridboxes/${country}/${lang}?erpNumbers=${[].concat(erp).map(encodeURIComponent).join(",")}`;
 
   // Parkside items with a store date, both current and announced
   const dealsUrl = (country, lang) => searchUrl(country, lang, "parkside", 200) + "&store=1";
@@ -124,6 +124,30 @@ var LidlCore = (() => {
     };
   }
 
+  // What the whole cart costs per country, in euros. Only the same article counts, and only if it can be ordered.
+  // items: [{ qty, rows }], rows as returned for a product, with euro amounts
+  function cartTotals(items) {
+    const usable = (r) => (r.match === "exact" || r.match === "current") && r.available && typeof r.eur === "number";
+    const byCountry = new Map();
+    let mix = 0;
+    let mixComplete = true;
+    for (const { qty, rows } of items) {
+      const offers = rows.filter(usable);
+      for (const r of offers) {
+        const sum = byCountry.get(r.country) || { country: r.country, total: 0, found: 0, home: r.match === "current", approx: false };
+        sum.total += r.eur * qty;
+        sum.found += 1;
+        sum.approx ||= r.currency !== "EUR";
+        byCountry.set(r.country, sum);
+      }
+      if (offers.length) mix += Math.min(...offers.map((r) => r.eur)) * qty;
+      else mixComplete = false;
+    }
+    const totals = [...byCountry.values()].map((s) => ({ ...s, complete: s.found === items.length }));
+    totals.sort((a, b) => b.found - a.found || a.total - b.total);
+    return { totals, best: totals.find((s) => s.complete) || null, mix: mixComplete && items.length ? mix : null };
+  }
+
   // Some shops give no end date; such an offer counts as running for seven days.
   // Returns every week in which the offer runs, so one can be in both.
   function dealWeeks(start, end, w) {
@@ -167,6 +191,11 @@ var LidlCore = (() => {
       .sort((a, b) => b.offers.length - a.offers.length || a.title.localeCompare(b.title));
   }
 
-  return { SHOPS, dealsUrl, weeks, dealWeeks, toDeal, groupDeals, parseProductUrl, gridboxUrl, searchUrl, modelCode, sharesIan, toOffer, pick, parseRates, withEuros, cheapest };
+  const DEFAULTS = { onProduct: true, onTiles: true, inCart: true, off: [] };
+
+  // The countries to ask: everything that is not switched off, and always the shop being visited.
+  const activeCountries = (off, here) => Object.keys(SHOPS).filter((c) => c === here || !(off || []).includes(c));
+
+  return { DEFAULTS, activeCountries, cartTotals, SHOPS, dealsUrl, weeks, dealWeeks, toDeal, groupDeals, parseProductUrl, gridboxUrl, searchUrl, modelCode, sharesIan, toOffer, pick, parseRates, withEuros, cheapest };
 })();
 if (typeof module !== "undefined") module.exports = LidlCore;
